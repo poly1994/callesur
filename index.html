@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Calle Sur">
+<meta name="theme-color" content="#ff3d8b">
+<title>Calle Sur – Bahía Palma</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<div id="hud" class="hidden">
+  <div id="tl">
+    <img id="heroHud" src="art/rico-hud.webp" width="52" height="52" alt="Rico Palma">
+    <div id="tlstats">
+      <div id="money">$0</div>
+      <div id="stars"></div>
+      <div class="bar hp"><i id="hpbar"></i></div>
+      <div class="bar armor"><i id="arbar"></i></div>
+    </div>
+  </div>
+  <div id="tr">
+    <canvas id="mini" width="240" height="240"></canvas>
+    <button id="pauseBtn" aria-label="Pausa">⏸</button>
+  </div>
+  <div id="obj" class="hidden"><span id="objText"></span> <b id="objTime"></b></div>
+  <div id="bust" class="hidden"><span data-i="arresting"></span><div class="bar"><i id="bustbar"></i></div></div>
+  <div id="toasts"></div>
+  <div id="big" class="hidden"><h1 id="bigT"></h1><p id="bigS"></p></div>
+  <div id="touch" class="hidden">
+    <div id="joyZone"></div>
+    <div id="joy"><div id="knob"></div></div>
+    <div id="btns">
+      <button id="bJump" class="hidden">⤴<small data-i="jump"></small></button>
+      <button id="bAct">🚗<small id="actLbl"></small></button>
+      <button id="bBrake">🛑<small data-i="brake"></small></button>
+    </div>
+  </div>
+</div>
+
+<div id="title" class="screen">
+  <img id="heroArt" class="hero-bg" src="art/rico-title.webp" alt="Rico Palma" width="600" height="800" fetchpriority="high">
+  <div class="shade"></div>
+  <div class="tcol top">
+    <div class="logo"><span class="l1">CALLE</span><span class="l2">SUR</span></div>
+    <p class="sub">· Bahía Palma ·</p>
+  </div>
+  <div class="tcol bottom">
+    <p id="heroName" class="hero-name">Rico Palma</p>
+    <p id="heroTag" class="hero-tag"></p>
+    <button id="playBtn" class="big" data-i="play"></button>
+    <div class="row"><button id="langBtn2" class="pill"></button></div>
+    <details class="help"><summary id="helpSum" data-i="howto"></summary><div id="helpTitle"></div></details>
+    <p class="tiny" data-i="adult"></p>
+  </div>
+</div>
+
+<div id="menu" class="screen hidden">
+  <div class="card wide">
+    <h2 data-i="paused"></h2>
+    <button id="resumeBtn" class="big" data-i="resume"></button>
+    <h3 data-i="missions"></h3>
+    <div id="mlist"></div>
+    <h3 data-i="cheats"></h3>
+    <p class="tiny" data-i="cheatHint"></p>
+    <div class="row cheatrow"><input id="cheatIn" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" maxlength="20"><button id="cheatBtn" class="pill" data-i="activate"></button></div>
+    <p id="cheatMsg" class="tiny"></p>
+    <details><summary data-i="seeCodes"></summary><p class="codes" id="codeList"></p></details>
+    <h3 data-i="settings"></h3>
+    <div class="row"><button id="langBtn" class="pill"></button><button id="sndBtn" class="pill"></button></div>
+    <div class="row"><button id="qBtn" class="pill"></button><button id="todBtn" class="pill"></button></div>
+    <div class="help" id="helpMenu"></div>
+    <button id="resetBtn" class="pill danger" data-i="reset"></button>
+  </div>
+</div>
+
+<div id="dlg" class="screen hidden">
+  <div class="card">
+    <h2 id="dlgT"></h2>
+    <p id="dlgP"></p>
+    <p id="dlgR" class="reward"></p>
+    <div class="row"><button id="dlgYes" class="big"></button><button id="dlgNo" class="pill"></button></div>
+  </div>
+</div>
+
+<script src="i18n.js"></script>
+<script src="game.js"></script>
+<script type="module" src="render3d.js"></script>
+<script>
+if ("serviceWorker" in navigator && location.protocol !== "file:") navigator.serviceWorker.register("sw.js").catch(() => {});
+</script>
+</body>
+</html>
