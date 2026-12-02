@@ -1,0 +1,274 @@
+[
+ {
+  "slug": "casual-walker",
+  "name": "Casual Walker",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/casual-walker",
+  "kind": "model"
+ },
+ {
+  "slug": "dog-walker",
+  "name": "Dog Walker",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/dog-walker",
+  "kind": "model"
+ },
+ {
+  "slug": "hiker",
+  "name": "Hiker",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/hiker",
+  "kind": "model"
+ },
+ {
+  "slug": "cyclist",
+  "name": "Cyclist",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/cyclist",
+  "kind": "model"
+ },
+ {
+  "slug": "race-marshal",
+  "name": "Race Marshal",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/race-marshal",
+  "kind": "model"
+ },
+ {
+  "slug": "hatchback",
+  "name": "Five-Door Hatchback",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/hatchback",
+  "kind": "model"
+ },
+ {
+  "slug": "estate-car",
+  "name": "Family Estate Car",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/estate-car",
+  "kind": "model"
+ },
+ {
+  "slug": "suv",
+  "name": "Mid-Size SUV",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/suv",
+  "kind": "model"
+ },
+ {
+  "slug": "muscle-car",
+  "name": "Muscle Car",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/muscle-car",
+  "kind": "model"
+ },
+ {
+  "slug": "pickup-truck",
+  "name": "Crew-Cab Pickup",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/pickup-truck",
+  "kind": "model"
+ },
+ {
+  "slug": "classic-coupe",
+  "name": "Classic 1970s Coupe",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/classic-coupe",
+  "kind": "model"
+ },
+ {
+  "slug": "city-taxi",
+  "name": "City Taxi",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/city-taxi",
+  "kind": "model"
+ },
+ {
+  "slug": "yellow-taxi",
+  "name": "Yellow Taxi Cab",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/yellow-taxi",
+  "kind": "model"
+ },
+ {
+  "slug": "police-car",
+  "name": "Police Patrol Car",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/police-car",
+  "kind": "model"
+ },
+ {
+  "slug": "delivery-van",
+  "name": "High-Roof Delivery Van",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/delivery-van",
+  "kind": "model"
+ },
+ {
+  "slug": "supercar",
+  "name": "Mid-Engine Supercar",
+  "license": "CC0-1.0",
+  "version": 2,
+  "url": "https://tevy.dev/models/supercar",
+  "kind": "model"
+ },
+ {
+  "slug": "rally-car",
+  "name": "Rally Car",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/rally-car",
+  "kind": "model"
+ },
+ {
+  "slug": "family-sedan",
+  "name": "Family Sedan",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/family-sedan",
+  "kind": "model"
+ },
+ {
+  "slug": "parking-garage",
+  "name": "Multi-Storey Car Park",
+  "license": "CC0-1.0",
+  "version": 2,
+  "url": "https://tevy.dev/models/parking-garage",
+  "kind": "model"
+ },
+ {
+  "slug": "hospital-building",
+  "name": "Hospital Building",
+  "license": "CC0-1.0",
+  "version": 2,
+  "url": "https://tevy.dev/models/hospital-building",
+  "kind": "model"
+ },
+ {
+  "slug": "police-station",
+  "name": "Police Station",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/police-station",
+  "kind": "model"
+ },
+ {
+  "slug": "glass-tower-crown",
+  "name": "Glass Tower Crown",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/glass-tower-crown",
+  "kind": "model"
+ },
+ {
+  "slug": "glass-tower-office-floor",
+  "name": "Glass Tower Office Floor",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/glass-tower-office-floor",
+  "kind": "model"
+ },
+ {
+  "slug": "glass-tower-lobby-floor",
+  "name": "Glass Tower Lobby Floor",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/glass-tower-lobby-floor",
+  "kind": "model"
+ },
+ {
+  "slug": "city-street-lamp",
+  "name": "City Street Lamp",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/city-street-lamp",
+  "kind": "model"
+ },
+ {
+  "slug": "traffic-light",
+  "name": "Traffic Light",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/traffic-light",
+  "kind": "model"
+ },
+ {
+  "slug": "park-bench",
+  "name": "Park Bench",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/park-bench",
+  "kind": "model"
+ },
+ {
+  "slug": "beach-umbrella",
+  "name": "Beach Umbrella",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/beach-umbrella",
+  "kind": "model"
+ },
+ {
+  "slug": "sun-lounger",
+  "name": "Sun Lounger",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/sun-lounger",
+  "kind": "model"
+ },
+ {
+  "slug": "lifeguard-tower",
+  "name": "Lifeguard Tower",
+  "license": "CC0-1.0",
+  "version": 2,
+  "url": "https://tevy.dev/models/lifeguard-tower",
+  "kind": "model"
+ },
+ {
+  "slug": "bird-of-paradise-plant",
+  "name": "Bird of Paradise Plant",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/models/bird-of-paradise-plant",
+  "kind": "model"
+ },
+ {
+  "slug": "golden-hour",
+  "name": "Golden Hour",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/skies/golden-hour",
+  "kind": "sky"
+ },
+ {
+  "slug": "scattered-cumulus",
+  "name": "Scattered Cumulus",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/skies/scattered-cumulus",
+  "kind": "sky"
+ },
+ {
+  "slug": "moonlit-night",
+  "name": "Moonlit Night",
+  "license": "CC0-1.0",
+  "version": 1,
+  "url": "https://tevy.dev/skies/moonlit-night",
+  "kind": "sky"
+ }
+]
